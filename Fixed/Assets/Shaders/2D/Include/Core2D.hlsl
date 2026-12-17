@@ -13,7 +13,7 @@
 // Lit
 #define COMMON_2D_LIT_OUTPUTS           \
         COMMON_2D_OUTPUTS               \
-        half2 lightingUV  : TEXCOORD1;
+        noperspective half2 lightingUV : TEXCOORD1;
 
 // Unlit
 // unityVertexID (SV_VertexID) is needed by the Unified per-sprite deformation path so the

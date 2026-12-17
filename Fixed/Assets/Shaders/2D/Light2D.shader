@@ -1,4 +1,4 @@
-Shader "Hidden/Light2D"
+Shader "Hidden/Light2DNoPerspective"
 {
     Properties
     {
@@ -30,7 +30,7 @@ Shader "Hidden/Light2D"
 
             #include_with_pragmas "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/ShapeLightShared.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
-            #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/LightingUtility.hlsl"
+            #include "Include/LightingUtility.hlsl"
             #include "Packages/com.unity.render-pipelines.core/ShaderLibrary/CommonLighting.hlsl"
 
             struct Attributes

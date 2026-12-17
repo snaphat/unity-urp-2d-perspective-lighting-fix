@@ -1,4 +1,4 @@
-Shader "Universal Render Pipeline/2D/Sprite-Lit-Default"
+Shader "Universal Render Pipeline/2D/Sprite-Lit-NoPerspective"
 {
     Properties
     {
@@ -27,7 +27,7 @@ Shader "Universal Render Pipeline/2D/Sprite-Lit-Default"
             Tags { "LightMode" = "Universal2D" }
 
             HLSLPROGRAM
-            #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/Core2D.hlsl"
+            #include "Include/Core2D.hlsl"
 
             #pragma vertex LitVertex
             #pragma fragment LitFragment
@@ -83,7 +83,7 @@ Shader "Universal Render Pipeline/2D/Sprite-Lit-Default"
             Tags { "LightMode" = "NormalsRendering"}
 
             HLSLPROGRAM
-            #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/Core2D.hlsl"
+            #include "Include/Core2D.hlsl"
 
             #pragma vertex NormalsRenderingVertex
             #pragma fragment NormalsRenderingFragment
@@ -136,7 +136,7 @@ Shader "Universal Render Pipeline/2D/Sprite-Lit-Default"
             Tags { "LightMode" = "UniversalForward" "Queue"="Transparent" "RenderType"="Transparent"}
 
             HLSLPROGRAM
-            #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/Core2D.hlsl"
+            #include "Include/Core2D.hlsl"
 
             #pragma vertex UnlitVertex
             #pragma fragment UnlitFragment
