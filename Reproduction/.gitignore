@@ -1,0 +1,15 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/obj/
+/.vs/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+
+/ProjectSettings/*
+!/ProjectSettings/GraphicsSettings.asset
+!/ProjectSettings/ProjectSettings.asset
+!/ProjectSettings/ProjectVersion.txt
